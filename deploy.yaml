@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+    name: scroll-web
+    spec:
+        containers:
+            - name: web
+                image: scroll-web
+                    ports:
+                          - containerPort: 80
+
